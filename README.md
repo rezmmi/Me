@@ -1,6 +1,12 @@
-# Hey, I'm aashkaanas 👋
+# Hey, I'm rezmmi 👋
 
 ### Aspiring Cybersecurity Researcher | Linux Enthusiast | Security Tool Developer
+
+<div align="center">
+
+<img src="https://media1.tenor.com/m/0l7FYORPrCgAAAAd/naruto-transformation-evolution-oh-yea.gif" width="420" alt="Naruto transformation animated GIF" />
+
+</div>
 
 I'm passionate about cybersecurity, web application security, Linux, and building practical security tools.
 
